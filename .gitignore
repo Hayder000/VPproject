@@ -1,0 +1,5 @@
+SourceCode/LibraryManagementSystem/build/
+SourceCode/LibraryManagementSystem/dist/
+SourceCode/LibraryManagementSystem/nbproject/private/
+*.class
+~$*.docx
